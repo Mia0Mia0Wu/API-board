@@ -1,0 +1,113 @@
+<div id="wrap">
+<style>
+:root{--bg:#0f1117;--fg:#e8eaf0;--dim:#9aa3b2;--ok:#34d399;--bad:#f87171;--warn:#fbbf24;--free:#60a5fa;--aux:#a78bfa;--line:#252a35;--card:#161a23}
+*{box-sizing:border-box}
+#wrap{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:var(--fg);background:var(--bg);padding:13px;font-size:13px}
+.hd{display:flex;align-items:baseline;gap:8px}
+h1{font-size:15px;margin:0;font-weight:700}
+.pl{font-size:10.5px;color:var(--aux);border:1px solid rgba(167,139,250,.35);background:rgba(167,139,250,.1);padding:1px 7px;border-radius:6px;font-weight:600}
+.sub{color:var(--dim);font-size:11px;margin:3px 0 9px}
+.sub b{color:#c3cbd8;font-weight:600}
+.bd{display:block;font-size:11px;color:#93c5fd;text-decoration:none;border:1px solid rgba(96,165,250,.3);background:rgba(96,165,250,.08);border-radius:8px;padding:6px 9px;margin-bottom:9px}
+.box{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:7px;background:var(--card)}
+.money{background:linear-gradient(180deg,#151b24,#141922)}
+.pts{background:#12161d;border-style:dashed}
+.ch{font-size:10px;color:#5f6878;margin-bottom:4px;display:flex;justify-content:space-between}
+.cells{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.cell span{color:var(--dim);font-size:9.5px;display:block}
+.cell b{font-size:13.5px;font-weight:650;font-variant-numeric:tabular-nums}
+.pillrow{display:flex;gap:5px;margin:9px 0 7px;flex-wrap:wrap}
+.pill{border:1px solid var(--line);background:var(--card);color:var(--dim);padding:3px 8px;border-radius:999px;font-size:10.5px;cursor:pointer}
+.pill.on{background:#2a3345;color:#fff;border-color:#3b465c}
+.sh{display:flex;align-items:center;gap:6px;cursor:pointer;padding:3px 2px 6px;user-select:none}
+.sh .t{font-size:11.5px;font-weight:650}
+.sh .c{font-size:9.5px;color:var(--dim);background:#1c2029;border:1px solid var(--line);border-radius:999px;padding:0 6px}
+.sh .h{font-size:9.5px;color:#5f6878;margin-left:auto}
+.sh .ar{color:#5f6878;font-size:9px;transition:transform .15s}
+.sh.cl .ar{transform:rotate(-90deg)}
+.body.cl{display:none}
+.row{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:8px 9px;margin-bottom:6px}
+.row.d{opacity:.5}
+.top{display:flex;align-items:center;gap:6px}
+.nm{font-weight:600;font-size:12.5px}
+.nm a{color:inherit;text-decoration:none}
+.nm a:hover{text-decoration:underline}
+.badge{margin-left:auto;font-size:9.5px;padding:2px 6px;border-radius:5px;font-weight:600;white-space:nowrap}
+.b-ok{background:rgba(52,211,153,.14);color:var(--ok)}
+.b-bad{background:rgba(248,113,113,.14);color:var(--bad)}
+.b-warn{background:rgba(251,191,36,.14);color:var(--warn)}
+.b-na{background:#1e2330;color:#8b95a6}
+.meta{margin-top:5px;display:flex;gap:5px;flex-wrap:wrap}
+.chip{font-size:9.5px;color:#9aa3b2;background:#1a1f29;border:1px solid #232936;border-radius:5px;padding:1px 6px;font-variant-numeric:tabular-nums}
+.chip b{color:#cfd6e2;font-weight:600}
+.bar{display:flex;align-items:center;gap:5px;margin-top:5px;background:#0e1219;border:1px solid #1d2431;border-radius:6px;padding:3px 6px;font-size:10px}
+.bar .k{color:#4d5665;flex:none;font-size:9px;letter-spacing:.4px}
+.bar .v{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:ui-monospace,Menlo,monospace;color:#c3cbd8}
+.bar button{flex:none;border:1px solid #2b3341;background:#161c26;color:#9aa3b2;border-radius:5px;padding:1px 6px;font-size:9px;cursor:pointer}
+.bar button.dn{color:var(--ok);border-color:rgba(52,211,153,.4)}
+.note{margin-top:5px;color:var(--dim);font-size:10.5px;line-height:1.5}
+.note b{color:#c8d0dd;font-weight:600}
+.fd{margin-top:4px;font-size:9px;color:#3f4959}
+.foot{margin-top:9px;color:#5f6878;font-size:9.5px;line-height:1.6;border-top:1px solid var(--line);padding-top:7px}
+</style>
+<div class="hd"><h1>API 平台总览</h1><span class="pl" id="plat">AUX</span></div>
+<div class="sub" id="sub"></div>
+<a class="bd" id="bd" href="#" target="_blank">↗ 打开完整看板（任意设备）</a>
+<div class="box money"><div class="ch"><span>美元余额池 · 对话 / 代码 / 中转</span><em>不含积分</em></div>
+<div class="cells"><div class="cell"><span>今日新增</span><b id="mA">—</b></div><div class="cell"><span>余额合计</span><b id="mB">—</b></div><div class="cell"><span>签到</span><b id="mO" style="font-size:10.5px">—</b></div></div></div>
+<div class="box pts"><div class="ch"><span>积分池 · 生图</span><em>不含金额</em></div>
+<div class="cells"><div class="cell"><span>今日新增</span><b id="pA">—</b></div><div class="cell"><span>积分合计</span><b id="pB">—</b></div><div class="cell"><span>口径</span><b style="font-size:10.5px">各站积分</b></div></div></div>
+<div class="pillrow" id="bar"></div>
+<div id="list"></div>
+<div class="foot">书签「API」27 条 1:1 · 金额与积分两套单位不相加 · 未公示的并发/上限留空不编<br>Key 不在本卡片里，全在 Bitwarden「API平台」文件夹</div>
+</div>
+<script>
+(function(){
+ var p=window.widgetData||{},st=p.sites||[],gs=p.groups||[],pl=p.platform||{};
+ var B={ok:['b-ok','已签'],fail:['b-bad','异常'],manual:['b-warn','待确认'],na:['b-na','免签到']};
+ function $(i){return document.getElementById(i)}
+ function cp(t,btn){var done=function(){btn.textContent='已复制';btn.className='dn';setTimeout(function(){btn.textContent='复制';btn.className=''},1300)};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,fb)}else fb();
+  function fb(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}ta.remove();done()}}
+ $('plat').textContent=pl.name||'AUX';
+ var signed=st.filter(function(s){return s.kind==='ok'}).length, dead=st.filter(function(s){return s.g==='dead'}).length;
+ $('sub').innerHTML='更新于 <b>'+(p.updatedAt||'—')+'</b> · 本卡 <b>'+st.length+'</b> 条（1:1）· 已签 <b>'+signed+'</b> · 停服 '+dead;
+ if(p.board){$('bd').href=p.board;$('bd').textContent='↗ 打开完整看板 ' + p.board.replace(/^https?:\/\//,'')}
+ var m=p.money||{},pt=p.points||{};
+ $('mA').textContent=m.add||'—';$('mB').textContent=m.bal||'—';$('mO').textContent=(signed+' / '+st.length);
+ $('pA').textContent=pt.add||'—';$('pB').textContent=pt.bal||'—';
+ var cur='all',bar=$('bar');
+ [['all','全部']].concat(gs.map(function(g){return [g.id,g.name.replace(/^[①-⑩⑤0-9]+[ ·]*/,'')]})).forEach(function(c){
+  var b=document.createElement('button');b.className='pill'+(c[0]==='all'?' on':'');b.textContent=c[1];
+  b.onclick=function(){cur=c[0];[].forEach.call(bar.children,function(x){x.className='pill'});b.className='pill on';draw()};
+  bar.appendChild(b)});
+ var cl={};
+ function draw(){
+  var L=$('list');L.innerHTML='';
+  gs.forEach(function(g){
+   if(cur!=='all'&&cur!==g.id)return;
+   var items=st.filter(function(s){return s.g===g.id});if(!items.length)return;
+   var sh=document.createElement('div');sh.className='sh'+(cl[g.id]?' cl':'');
+   sh.innerHTML='<span class="ar">▾</span><span class="t">'+g.name+'</span><span class="c">'+items.length+'</span><span class="h">'+(g.hint||'')+'</span>';
+   var bd=document.createElement('div');bd.className='body'+(cl[g.id]?' cl':'');
+   sh.onclick=function(){cl[g.id]=!cl[g.id];sh.className='sh'+(cl[g.id]?' cl':'');bd.className='body'+(cl[g.id]?' cl':'')};
+   items.forEach(function(s){
+    var mm=B[s.kind||'na']||B.na;
+    var chips=(s.chips||[]).map(function(c){return '<span class="chip">'+c+'</span>'}).join('');
+    var d=document.createElement('div');d.className='row'+(s.g==='dead'?' d':'');
+    d.innerHTML='<div class="top"><span class="nm"><a href="'+(s.u||'#')+'" target="_blank">'+s.n+'</a></span><span class="badge '+mm[0]+'">'+mm[1]+'</span></div>'
+      +(chips?'<div class="meta">'+chips+'</div>':'')
+      +bar2('站点',s.site)+bar2('API',s.api)
+      +'<div class="note">'+(s.note||'')+'</div>'+(s.fold?'<div class="fd">'+s.fold+'</div>':'');
+    bd.appendChild(d);
+   });
+   L.appendChild(sh);L.appendChild(bd);
+  });
+  [].forEach.call(L.querySelectorAll('.bar button'),function(btn){
+   btn.onclick=function(){cp(btn.parentNode.querySelector('.v').textContent,btn)}});
+ }
+ function bar2(l,v){ if(!v) return '<div class="bar"><span class="k">'+l+'</span><span class="v">—</span></div>';
+  return '<div class="bar"><span class="k">'+l+'</span><span class="v">'+v+'</span><button>复制</button></div>'}
+ draw();
+})();
+</script>

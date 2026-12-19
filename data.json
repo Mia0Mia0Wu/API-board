@@ -1,16 +1,18 @@
 {
  "meta": {
   "title": "API 总看板",
-  "updated": "2026-12-19 17:40",
-  "bookmarkCount": 27,
+  "updated": "2026-12-19 17:58",
+  "bookmarkCount": 30,
   "platform": "AUX · M1 Pro",
   "money": {
-   "bal": "$17,203.88",
-   "add": "+658"
+   "bal": "$15,116.75",
+   "add": "+$659",
+   "note": "已剔除 nun 的 $9,999,998.95 测试额度；¥ 与积分不在本池"
   },
   "points": {
    "bal": "5,099",
-   "add": "+127"
+   "add": "+127",
+   "note": "仅生图站积分，不与美元相加"
   }
  },
  "sites": [
@@ -91,17 +93,17 @@
    "n": "生图小站",
    "mod": "img",
    "cat": "C",
-   "sign": "fail",
+   "sign": "no",
    "page": "https://llm.lyzm.xyz/",
    "site": "https://llm.lyzm.xyz",
    "api": "https://llm.lyzm.xyz/v1",
    "key": "",
-   "keys": "0 / —",
+   "keys": "2 / —",
    "add": "—",
-   "bal": "",
-   "unit": "",
-   "limit": "NewAPI 网关 · 并发未公示",
-   "note": "标准 NewAPI 站。今天打开落成登录页（会话过期），所以点数读不到。失败原因：会话失效。建议：重新登录一次就能读余额。",
+   "bal": "¥10",
+   "unit": "CNY",
+   "limit": "NewAPI 网关 · 余额 ¥10 · 并发未公示",
+   "note": "标准 NewAPI 站，已登录（wr_525@qq.com），余额 ¥10，2 个 Key（img / ios）。文生图 /v1/images/generations，图生图 /v1/images/edits，无限画布 canvas.lyzm.xyz。免签到。",
    "fold": "API › 公益站"
   },
   {
@@ -170,10 +172,10 @@
    "key": "",
    "keys": "1 / —",
    "add": "—",
-   "bal": "$9,999,998.95",
+   "bal": "—",
    "unit": "usd",
-   "limit": "权限已暂停",
-   "note": "站点把权限停了，余额还在（$9,999,998.95 是测试额度，不可当真）。失败原因：账号权限被暂停。建议：已在申请恢复，恢复后补真实额度。",
+   "limit": "权限已暂停 · 不计入总额",
+   "note": "站点把权限停了。<b>余额那一栏是测试额度 $9,999,998.95，不是真钱，已从总额里剔除</b>，页面只留记录。失败原因：账号权限被暂停。建议：已在申请恢复，恢复后补真实额度，再回填本行。",
    "fold": "API › 公益站"
   },
   {
@@ -499,6 +501,60 @@
    "limit": "未建账号",
    "note": "还没建账号，也没查额度。要用就先注册，再补全三栏。",
    "fold": "API › 根目录"
+  },
+  {
+   "id": "api42",
+   "n": "42 API",
+   "mod": "chat",
+   "cat": "B",
+   "sign": "ok",
+   "page": "https://api.42x.shop/profile",
+   "site": "https://api.42x.shop",
+   "api": "https://api.42x.shop/v1",
+   "key": "",
+   "keys": "— / —",
+   "add": "+$0.94",
+   "bal": "$9.45",
+   "unit": "usd",
+   "limit": "并发未公示 · complimentary 分组 0 倍率",
+   "note": "<b>新增（原不在书签，已补进公益站）</b>。每日签到发随机额度、<b>无需验证码</b>，一点到账，今日 +BTC 0.9374 ≈ <b>+$0.94 → 余额 $9.45</b>（总用量 1.49，17 次请求）。站点把币种显示成 BTC，实为美元口径，已并入美元池。有 complimentary 分组（0 倍率、不扣余额，但站方公告「请勿高并发」）。",
+   "fold": "API › 公益站"
+  },
+  {
+   "id": "cmapi",
+   "n": "CM-API 公益站",
+   "mod": "chat",
+   "cat": "B",
+   "sign": "ok",
+   "page": "https://api.chengmo.cc.cd/profile",
+   "site": "https://api.chengmo.cc.cd",
+   "api": "https://api.chengmo.cc.cd/v1",
+   "key": "",
+   "keys": "— / —",
+   "add": "+$1.42",
+   "bal": "$11.42",
+   "unit": "usd",
+   "limit": "并发未公示 · 通道近乎空",
+   "note": "<b>新增（原不在书签，已补进公益站）</b>。每日签到、<b>无需验证码</b>，今日 +$1.42 → $11.42（总用量仅 $0.0083，10 次请求）。<b>但调不通</b>：/v1/chat/completions 实测 60 秒 0 字节超时。站内公告：9-29「数据库备份卡死…暂时没空搞渠道…不一定还会有模型」→ 余额好看，别把活压这里。",
+   "fold": "API › 公益站"
+  },
+  {
+   "id": "pomelo",
+   "n": "Pomelo",
+   "mod": "chat",
+   "cat": "B",
+   "sign": "fail",
+   "page": "https://api.67.si/profile",
+   "site": "https://api.67.si",
+   "api": "https://api.67.si/v1",
+   "key": "",
+   "keys": "— / —",
+   "add": "需人机验证",
+   "bal": "¥0.0804",
+   "unit": "CNY",
+   "limit": "并发未公示",
+   "note": "<b>新增（原不在书签，已补进公益站）</b>。就是那个<b>快用完的站</b>：总用量 ¥0.9196 / 23 次请求，只剩 ¥0.0804。每日签到有随机额度，<b>但签到要过 Turnstile 人机验证</b>，脚本点不到 → 只能你本人去页面点一下。API 实测 grok-4.7 是通的。人民币单位，<b>未并入美元池</b>。",
+   "fold": "API › 公益站"
   }
  ],
  "extra": [

@@ -1,13 +1,13 @@
 {
  "meta": {
   "title": "API 总看板",
-  "updated": "2026-12-19 17:58",
+  "updated": "2026-12-20 09:23",
   "bookmarkCount": 30,
   "platform": "AUX · M1 Pro",
   "money": {
    "bal": "$15,116.75",
    "add": "+$659",
-   "note": "已剔除 nun 的 $9,999,998.95 测试额度；¥ 与积分不在本池"
+   "note": "已剔除 nun 的 $9,999,998.95 测试额度；¥ 与积分不在本池（MengMa 待登录，未计入）"
   },
   "points": {
    "bal": "5,099",
@@ -41,7 +41,7 @@
    "cat": "B",
    "sign": "ok",
    "page": "https://pipiwangcom.com/app/",
-   "site": "https://pipiwangcom.com",
+   "site": "https://img.pipiwangcom.com",
    "api": "https://api.pipiwangcom.com/v1",
    "key": "",
    "keys": "2 / 10",
@@ -272,19 +272,25 @@
    "id": "mengma",
    "n": "MengMa",
    "mod": "code",
-   "cat": "X",
-   "sign": "dead",
+   "cat": "B",
+   "sign": "chk",
    "page": "https://mengmaai.pro/",
    "site": "https://mengmaai.pro",
    "api": "",
    "key": "",
    "keys": "0 / —",
    "add": "—",
-   "bal": "",
+   "bal": "—",
    "unit": "",
    "limit": "已停服",
-   "note": "判定关停：mengmaai.pro 的 A/AAAA 全空，mengmaai.com 的 CNAME 指向 overdue.aliyun.com（阿里云欠费页）。不是加载慢。留着当墓碑，要删说一声。",
-   "fold": "API › 公益站"
+   "note": "已复活：mengmaai.pro 走 Cloudflare（104.21.11.140 / 172.67.166.38），首页 / 登录 / 定价 全返回 200，前端 JS/CSS 均 200（/assets/index-7ETndDK8.js 151KB），/v1/models 返回 401 API_KEY_REQUIRED → 服务活着、只是要 Key。此前判「停服」是本机代理 TUN 把域名劫持到 198.20.x 造成的误判；另外 mengmaai.com 才是欠费页（CNAME 指向 overdue.aliyun.com），那是另一个域名。待办：登录看余额与签到入口，再回填。",
+   "fold": "API › 公益站",
+   "g": "code",
+   "chips": [
+    "已复活 · 云端在线",
+    "<b>待登录</b>",
+    "余额 —"
+   ]
   },
   {
    "id": "freepi",

@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-20",
+ "source": "openrouter",
+ "total": 479,
+ "free": {
+  "prime-intellect/intellect-4:free": "Prime Intellect: INTELLECT-4 (free)",
+  "google/lyria-4": "Google: Lyria 4",
+  "scaledown/toolcall-fast:free": "ScaleDown: Toolcall Fast (free)",
+  "~recursive/flint-latest:free": "Recursive: Flint Latest (free)",
+  "recursive/flint-v1.1:free": "Recursive: Flint 1.1 (free)",
+  "scaledown/toolcall:free": "ScaleDown: Toolcall (free)",
+  "liquid/lfm-3-1.7b:free": "LiquidAI: LFM3-1.7B (free)",
+  "nvidia/nemotron-3.5-super-vl:free": "NVIDIA: Nemotron 3.5 Super VL (free)",
+  "~z-ai/glm-latest:free": "Z.ai: GLM Latest (free)",
+  "z-ai/glm-5.3:free": "Z.ai: GLM 5.3 (free)",
+  "nvidia/nemotron-3.5-lightning:free": "NVIDIA: Nemotron 3.5 Lightning (free)",
+  "nvidia/nemotron-3-ultra-550b-a55b:free": "NVIDIA: Nemotron 3 Ultra (free)",
+  "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": "NVIDIA: Nemotron 3 Nano Omni (free)",
+  "google/gemma-4-26b-a4b-it:free": "Google: Gemma 4 26B A4B  (free)",
+  "google/gemma-4-31b-it:free": "Google: Gemma 4 31B (free)",
+  "google/lyria-3-pro-preview": "Google: Lyria 3 Pro Preview",
+  "google/lyria-3-clip-preview": "Google: Lyria 3 Clip Preview",
+  "openrouter/free": "Free Models Router"
+ }
+}

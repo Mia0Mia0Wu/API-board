@@ -1,0 +1,246 @@
+{
+ "公益站": [
+  {
+   "n": "路由公园",
+   "u": "https://routerpark.com/zh/bbs"
+  },
+  {
+   "n": "OmniAi",
+   "u": "https://sub.omniai.cc/custom/daily-checkin"
+  },
+  {
+   "n": "ChatflowsAI",
+   "u": "https://ai.chatflowsai.com/dashboard"
+  },
+  {
+   "n": "ChatGPT2API",
+   "u": "https://gpt4c.552500.xyz/"
+  },
+  {
+   "n": "HappyCoding",
+   "u": "https://happycoding.xyz/profile"
+  },
+  {
+   "n": "Agent Router",
+   "u": "https://agentrouter.org/console/topup"
+  },
+  {
+   "n": "星驰API公益站",
+   "u": "https://xingchiapi.com/login?redirect=/dashboard"
+  },
+  {
+   "n": "MengMa",
+   "u": "https://mengmaai.pro/"
+  },
+  {
+   "n": "仪表盘 - KEY RUO",
+   "u": "https://keyruo.com/dashboard"
+  },
+  {
+   "n": "Aj生图",
+   "u": "https://image.a-j.app/checkin"
+  },
+  {
+   "n": "皮皮智绘",
+   "u": "https://img.pipiwangcom.com/"
+  },
+  {
+   "n": "虾蹬生图",
+   "u": "https://ai01.teleapi.top/draw/"
+  },
+  {
+   "n": "生图小站",
+   "u": "https://llm.lyzm.xyz/"
+  },
+  {
+   "n": "噜皮生图",
+   "u": "https://image.mlgb7.com/login?redirect=/account"
+  },
+  {
+   "n": "nun",
+   "u": "https://nun.loc.cc/#/overview"
+  },
+  {
+   "n": "42 API",
+   "u": "https://api.42x.shop/profile"
+  },
+  {
+   "n": "CM-API 公益站",
+   "u": "https://api.chengmo.cc.cd/profile"
+  },
+  {
+   "n": "Pomelo",
+   "u": "https://api.67.si/profile"
+  }
+ ],
+ "限免": [
+  {
+   "n": "Freepi",
+   "u": "https://freepi.ai/models"
+  },
+  {
+   "n": "TokenRouter",
+   "u": "https://www.tokenrouter.com/console/pricing"
+  },
+  {
+   "n": "OpenRouter",
+   "u": "https://openrouter.ai/models?order=pricing-low-to-high"
+  },
+  {
+   "n": "BlazeAPI ",
+   "u": "https://blazeai.boxu.dev/"
+  },
+  {
+   "n": "HackLLM",
+   "u": "https://www.hackllm.biz/freellm"
+  }
+ ],
+ "长期限免": [
+  {
+   "n": "智谱 BigModel GLM",
+   "u": "https://bigmodel.cn/"
+  },
+  {
+   "n": "小米 MiMo",
+   "u": "https://mimo.mi.com/"
+  },
+  {
+   "n": "硅基流动 SiliconFlow",
+   "u": "https://cloud.siliconflow.cn/"
+  },
+  {
+   "n": "Google Gemini API",
+   "u": "https://aistudio.google.com/apikey"
+  },
+  {
+   "n": "Groq",
+   "u": "https://console.groq.com/keys"
+  },
+  {
+   "n": "Cerebras",
+   "u": "https://cloud.cerebras.ai/"
+  },
+  {
+   "n": "Mistral",
+   "u": "https://console.mistral.ai/"
+  },
+  {
+   "n": "Cloudflare Workers AI",
+   "u": "https://dash.cloudflare.com/"
+  },
+  {
+   "n": "GitHub Models",
+   "u": "https://github.com/marketplace/models"
+  },
+  {
+   "n": "魔搭 ModelScope",
+   "u": "https://modelscope.cn/"
+  },
+  {
+   "n": "阿里云百炼",
+   "u": "https://bailian.console.aliyun.com/"
+  },
+  {
+   "n": "Cohere",
+   "u": "https://dashboard.cohere.com/api-keys"
+  },
+  {
+   "n": "Together AI",
+   "u": "https://api.together.ai/"
+  },
+  {
+   "n": "Hyperbolic",
+   "u": "https://app.hyperbolic.xyz/"
+  },
+  {
+   "n": "SambaNova",
+   "u": "https://cloud.sambanova.ai/"
+  },
+  {
+   "n": "NVIDIA NIM",
+   "u": "https://build.nvidia.com/"
+  },
+  {
+   "n": "OVHcloud AI Endpoints",
+   "u": "https://endpoints.ai.cloud.ovh.net/"
+  },
+  {
+   "n": "火山方舟 豆包",
+   "u": "https://console.volcengine.com/ark"
+  },
+  {
+   "n": "腾讯混元",
+   "u": "https://console.cloud.tencent.com/hunyuan/api-key"
+  },
+  {
+   "n": "百度千帆",
+   "u": "https://console.bce.baidu.com/qianfan/"
+  },
+  {
+   "n": "讯飞星火",
+   "u": "https://console.xfyun.cn/"
+  },
+  {
+   "n": "MiniMax",
+   "u": "https://platform.minimaxi.com/"
+  },
+  {
+   "n": "阶跃星辰 StepFun",
+   "u": "https://platform.stepfun.com/"
+  },
+  {
+   "n": "月之暗面 Kimi",
+   "u": "https://platform.moonshot.cn/"
+  },
+  {
+   "n": "零一万物 01.AI",
+   "u": "https://platform.lingyiwanwu.com/"
+  },
+  {
+   "n": "商汤日日新",
+   "u": "https://platform.sensenova.cn/"
+  },
+  {
+   "n": "天工 Skywork",
+   "u": "https://model-platform.tiangong.cn/"
+  },
+  {
+   "n": "Fireworks",
+   "u": "https://fireworks.ai/"
+  },
+  {
+   "n": "DeepInfra",
+   "u": "https://deepinfra.com/"
+  }
+ ],
+ "付费中转": [
+  {
+   "n": "Freebuff",
+   "u": "https://freebuff.com/"
+  },
+  {
+   "n": "Dokobot",
+   "u": "https://dokobot.ai/zh-CN/pricing"
+  },
+  {
+   "n": "Fathom ",
+   "u": "https://fathomsearch.xyz/"
+  },
+  {
+   "n": "Monid",
+   "u": "https://monid.ai/lp/free-social-api?utm_source=freeapi.so"
+  },
+  {
+   "n": "Flovia",
+   "u": "https://console.flovia.dev/groupbuy/overview?locale=en"
+  },
+  {
+   "n": "HiAPI ",
+   "u": "https://hiapi.ai/zh/models"
+  },
+  {
+   "n": "APIMart",
+   "u": "https://apimart.ai/zh/model?type=image"
+  }
+ ]
+}

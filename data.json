@@ -103,7 +103,7 @@
    "bal": "¥10",
    "unit": "CNY",
    "limit": "NewAPI 网关 · 余额 ¥10 · 并发未公示",
-   "note": "标准 NewAPI 站，已登录（wr_525@qq.com），余额 ¥10，2 个 Key（img / ios）。文生图 /v1/images/generations，图生图 /v1/images/edits，无限画布 canvas.lyzm.xyz。免签到。",
+   "note": "标准 NewAPI 站，已登录（账号见 Bitwarden），余额 ¥10，2 个 Key（img / ios）。文生图 /v1/images/generations，图生图 /v1/images/edits，无限画布 canvas.lyzm.xyz。免签到。",
    "fold": "API › 公益站"
   },
   {
